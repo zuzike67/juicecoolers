@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<title>Juice Coolers</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fdf8f2;
+}
+
+.nav {
+  display: flex;
+  background-color: #222;
+}
+
+.nav button {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  background: #222;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.nav button:hover {
+  background: #444;
+}
+
+.nav button.active {
+  background: #ff6600;
+}
+
+.tabcontent {
+  display: none;
+  padding: 20px;
+}
+
+/* Contact stílusok */
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+.contact-wrapper {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 250px;
+  text-align: center;
+}
+
+.contact-info img {
+  width: 180px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.contact-info h3 {
+  margin: 10px 0 5px;
+  color: #555;
+}
+
+.contact-info p {
+  margin: 5px 0;
+  color: #333;
+}
+
+.contact-info a {
+  display: inline-block;
+  margin: 5px;
+  text-decoration: none;
+  color: #fff;
+  background: #ff6600;
+  padding: 10px 14px;
+  border-radius: 50%;
+  font-size: 16px;
+}
+
+.contact-info a:hover {
+  background: #e55a00;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-form input, 
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.contact-form button {
+  padding: 12px;
+  background: #ff6600;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.contact-form button:hover {
+  background: #e55a00;
+}
+
+/* Home / About / Foglalás tartalom */
+p, h2 {
+  color: #333;
+}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <button class="tablink active" onclick="openTab(event, 'home')">Home</button>
+  <button class="tablink" onclick="openTab(event, 'about')">About</button>
+  <button class="tablink" onclick="openTab(event, 'booking')">Foglalás</button>
+  <button class="tablink" onclick="openTab(event, 'contact')">Contact</button>
+</div>
+
+<!-- HOME -->
+<div id="home" class="tabcontent" style="display:block;">
+  <div class="container" style="text-align:center;">
+    <h1 style="font-size:2.5em; color:#ff6600;">Juice Coolers</h1>
+    <p style="font-size:1.2em; font-weight:bold;">Retro slágerek, felejthetetlen hangulat!</p>
+
+    <img src="zenekar.jpg" alt="Juice Coolers zenekar" 
+         style="width:80%; max-width:600px; height:auto; border-radius:15px; margin:20px 0;">
+
+    <p style="font-size:1em; line-height:1.6;">
+      Mi vagyunk a Juice Coolers, egy lendületes retro zenekar, akik több mint egy éve hozzák 
+      a legnagyobb slágereket falunapokra, esküvőkre és mindenféle rendezvényre.
+    </p>
+
+    <p style="font-size:1em; line-height:1.6;">
+      Célunk, hogy minden fellépés igazi élmény legyen: a közönség velünk együtt énekel, táncol 
+      és jól érzi magát. Nálunk a hangulat garantált! 🎉
+    </p>
+    <h3>Hallgasd a zenéinket:</h3>
+<ul>
+  <li><a href="https://www.youtube.com/watch?v=7kIL8oupwng" target="_blank">Dal 1</a></li>
+  <li><a href="https://www.youtube.com/watch?v=VIDEOKOD2" target="_blank">Dal 2</a></li>
+  <li><a href="https://www.youtube.com/watch?v=VIDEOKOD3" target="_blank">Dal 3</a></li>
+</ul>
+ 
+
+    <a href="#booking" onclick="openTab(event, 'booking')" style="
+       display:inline-block;
+       padding:12px 25px;
+       background:#ff6600;
+       color:white;
+       font-weight:bold;
+       border-radius:8px;
+       text-decoration:none;
+       margin-top:15px;
+       ">Foglalj minket most</a>
+  </div>
+</div>
+<!-- ABOUT -->
+<div id="about" class="tabcontent">
+  <div class="container">
+    <h2>Rólunk</h2>
+    <p>Mi vagyunk a Juice Coolers, egy lendületes retro zenekar, akik több mint egy éve hozzák a legnagyobb slágereket falunapokra, esküvőkre és rendezvényekre. 🎶</p>
+    
+    <div class="band-members" style="display:flex; flex-wrap:wrap; gap:30px; justify-content:center;">
+      
+      <div class="member" style="text-align:center; width:180px;">
+        <img src="tamas.jpg" alt="Szabó Tamás" style="width:150px; height:auto; border-radius:10px;">
+        <h3>Szabó Tamás</h3>
+        <p>Dobos</p>
+      </div>
+      
+      <div class="member" style="text-align:center; width:180px;">
+        <img src="zsolt.jpg" alt="Biczó Zsolt" style="width:150px; height:auto; border-radius:10px;">
+        <h3>Biczó Zsolt</h3>
+        <p>Gitáros</p>
+      </div>
+
+      <div class="member" style="text-align:center; width:180px;">
+        <img src="virag.jpg" alt="Majorosi Virág" style="width:150px; height:auto; border-radius:10px;">
+        <h3>Majorosi Virág</h3>
+        <p>Énekes</p>
+      </div>
+
+      <div class="member" style="text-align:center; width:180px;">
+        <img src="gabor.jpg" alt="Fejes Gábor" style="width:150px; height:auto; border-radius:10px;">
+        <h3>Fejes Gábor</h3>
+        <p>Basszusgitáros</p>
+      </div>
+
+      <div class="member" style="text-align:center; width:180px;">
+        <img src="peti.jpg" alt="Czifra Péter" style="width:150px; height:auto; border-radius:10px;">
+        <h3>Czifra Péter</h3>
+        <p>Szintis</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- FOGALÁS -->
+<div id="booking" class="tabcontent">
+  <div class="container">
+    <h2>Foglalás</h2>
+    <p>Ha szeretnéd, hogy a Juice Coolers zenéljen a rendezvényeden, töltsd ki az alábbi űrlapot! 🎶</p>
+    <p>Minél több információt adsz meg, annál könnyebben tudunk válaszolni.</p>
+
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <img src="logo.png" alt="Juice Coolers">
+        <h3>Juice Coolers</h3>
+        <p>Retro zenekar, falunapokra, esküvőkre és rendezvényekre</p>
+        <p>+36 70 600 24 75</p>
+        <p>info@juicecoolers.hu</p>
+        <a href="tel:+36209465266">📞</a>
+        <a href="mailto:info@juicecoolers.hu">✉️</a>
+        <a href="https://facebook.com" target="_blank">📘</a>
+      </div>
+
+      <div class="contact-form">
+        <form>
+          <input type="text" name="name" placeholder="Név*" required>
+          <input type="email" name="email" placeholder="E-mail*" required>
+          <input type="tel" name="phone" placeholder="Telefonszám*" required>
+          <input type="text" name="date" placeholder="Tervezett időpont*" required>
+          <input type="text" name="event" placeholder="Milyen rendezvény lesz?*" required>
+          <textarea name="message" rows="5" placeholder="Különleges kérések, üzenet"></textarea>
+          <button type="submit">Foglalás küldése</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- KONTAKT -->
+<div id="contact" class="tabcontent">
+  <div class="container">
+    <h2>Kapcsolat</h2>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <img src="zenekar.jpg" alt="Juice Coolers" width="5000">
+        <h3>Név: Juice Coolers</h3>
+        <p>Zenekar vezető</p>
+        <p>+36 20 94 65 266</p>
+        <p>info@juicecoolers.hu</p>
+        <a href="tel:+36209465266">📞</a>
+        <a href="mailto:info@juicecoolers.hu">✉️</a>
+        <a href="https://facebook.com" target="_blank">📘</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function openTab(evt, tabName) {
+  let i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablink");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].classList.remove("active");
+  }
+  document.getElementById(tabName).style.display = "block";
+  evt.currentTarget.classList.add("active");
+}
+</script>
+
+</body>
+</html>
